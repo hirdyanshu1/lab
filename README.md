@@ -1,2 +1,4 @@
 # lab
-this is test repo
+
+this is test repository , and we are practicing .
+
